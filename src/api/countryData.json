@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "countryName": "India",
+    "capital": "New Delhi",
+    "population": "1.4 billion",
+    "interestingFact": "India is the largest democracy in the world."
+  },
+  {
+    "id": 2,
+    "countryName": "China",
+    "capital": "Beijing",
+    "population": "1.4 billion",
+    "interestingFact": "China is home to the Great Wall, the longest man-made structure in the world."
+  },
+  {
+    "id": 3,
+    "countryName": "United States",
+    "capital": "Washington, D.C.",
+    "population": "331 million",
+    "interestingFact": "The United States has the world's largest economy."
+  },
+  {
+    "id": 4,
+    "countryName": "Brazil",
+    "capital": "Brasília",
+    "population": "214 million",
+    "interestingFact": "Brazil is home to the Amazon Rainforest, the largest rainforest on Earth."
+  },
+  {
+    "id": 5,
+    "countryName": "Russia",
+    "capital": "Moscow",
+    "population": "144 million",
+    "interestingFact": "Russia is the largest country in the world by land area."
+  },
+  {
+    "id": 6,
+    "countryName": "Japan",
+    "capital": "Tokyo",
+    "population": "125 million",
+    "interestingFact": "Japan is made up of over 6,800 islands."
+  },
+  {
+    "id": 7,
+    "countryName": "Australia",
+    "capital": "Canberra",
+    "population": "26 million",
+    "interestingFact": "Australia is home to the Great Barrier Reef, the largest coral reef system."
+  },
+  {
+    "id": 8,
+    "countryName": "Egypt",
+    "capital": "Cairo",
+    "population": "111 million",
+    "interestingFact": "Egypt is famous for the ancient pyramids of Giza, one of the Seven Wonders of the Ancient World."
+  },
+  {
+    "id": 9,
+    "countryName": "South Africa",
+    "capital": "Pretoria (administrative), Bloemfontein (judicial), Cape Town (legislative)",
+    "population": "60 million",
+    "interestingFact": "South Africa is the only country in the world with three capital cities."
+  },
+  {
+    "id": 10,
+    "countryName": "Canada",
+    "capital": "Ottawa",
+    "population": "39 million",
+    "interestingFact": "Canada has more lakes than the rest of the world combined."
+  }
+]

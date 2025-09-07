@@ -1,0 +1,17 @@
+[
+    {
+        "icon":"MdLocationPin",
+        "title":"Find Us",
+        "details":"Pune, Maharastra"
+    },
+     {
+        "icon":"IoCallSharp",
+        "title":"Call Us",
+        "details":"998985689"
+    },
+     {
+        "icon":"TbMailPlus",
+        "title":"Mail Us",
+        "details":"Contactme@gmail.com"
+    }
+]
